@@ -1,31 +1,27 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-11-30T21:09:40Z",
-    "collected": 132,
-    "new": 34,
-    "notebooklm_ok": 41,
+    "run_at": "2026-11-30T21:53:05Z",
+    "collected": 135,
+    "new": 1,
+    "notebooklm_ok": 2,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
     "notebooks_total": 114,
-    "unclassified": 2,
-    "merged": 6,
+    "unclassified": 0,
+    "merged": 0,
     "by_source": {
       "Zenn/Qiita": 51,
       "Unity/UE": 10,
       "CEDEC": 25,
-      "Papers": 23,
+      "Papers": 26,
       "ReleaseNotes": 13,
       "X posts": 0,
       "GameMedia": 10
     },
     "failed_sources": 4,
     "source_failures": [
-      {
-        "source": "semantic_scholar:developer documentation usage behavior",
-        "error": "HTTP 429 after 5 attempts"
-      },
       {
         "source": "semantic_scholar:video tutorial software learning",
         "error": "HTTP 429 after 5 attempts"
@@ -35,8 +31,12 @@
         "error": "HTTP 429 after 5 attempts"
       },
       {
+        "source": "semantic_scholar:tutorial maintenance technical debt",
+        "error": "HTTP 429 after 5 attempts"
+      },
+      {
         "source": "semantic_scholar",
-        "error": "rate limited (HTTP 429): 6 queries skipped"
+        "error": "rate limited (HTTP 429): 5 queries skipped"
       }
     ],
     "watch_new": 0
