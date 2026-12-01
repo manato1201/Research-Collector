@@ -1,16 +1,16 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-01T09:05:02Z",
+    "run_at": "2026-12-01T21:05:48Z",
     "collected": 111,
-    "new": 24,
-    "notebooklm_ok": 31,
+    "new": 30,
+    "notebooklm_ok": 46,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
     "notebooks_total": 114,
     "unclassified": 3,
-    "merged": 3,
+    "merged": 0,
     "by_source": {
       "Zenn/Qiita": 53,
       "Unity/UE": 10,
@@ -21,7 +21,7 @@
     },
     "failed_sources": 0,
     "source_failures": [],
-    "watch_new": 3
+    "watch_new": 0
   },
   "weekly": {
     "status": "ok",
