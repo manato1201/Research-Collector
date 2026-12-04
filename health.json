@@ -1,85 +1,27 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-03T21:11:46Z",
-    "collected": 111,
-    "new": 16,
-    "notebooklm_ok": 21,
+    "run_at": "2026-12-04T09:04:38Z",
+    "collected": 112,
+    "new": 25,
+    "notebooklm_ok": 32,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
     "notebooks_total": 114,
-    "unclassified": 2,
-    "merged": 0,
+    "unclassified": 3,
+    "merged": 4,
     "by_source": {
-      "Zenn/Qiita": 51,
+      "Zenn/Qiita": 54,
       "Unity/UE": 10,
       "CEDEC": 25,
-      "Papers": 2,
       "ReleaseNotes": 13,
       "X posts": 0,
       "GameMedia": 10
     },
-    "failed_sources": 14,
-    "source_failures": [
-      {
-        "source": "arxiv:retrieval augmented generation tutorial ",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:LLM step by step instruction generation",
-        "error": "The read operation timed out"
-      },
-      {
-        "source": "arxiv:conversational agent learning assistance",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:chatbot technical documentation question",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:video tutorial learning behavior softwar",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:developer documentation usage behavior",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:software documentation maintenance outda",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "arxiv:tutorial obsolescence software update",
-        "error": "HTTP Error 429: Unknown Error"
-      },
-      {
-        "source": "semantic_scholar:developer documentation usage behavior",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:video tutorial software learning",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:tutorial maintenance technical debt",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:software documentation outdated obsolete",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:RAG retrieval augmented generation docum",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar",
-        "error": "rate limited (HTTP 429): 3 queries skipped"
-      }
-    ],
-    "watch_new": 0
+    "failed_sources": 0,
+    "source_failures": [],
+    "watch_new": 2
   },
   "weekly": {
     "status": "ok",
