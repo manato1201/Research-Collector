@@ -1,49 +1,27 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-10T21:11:51Z",
-    "collected": 143,
-    "new": 24,
-    "notebooklm_ok": 35,
+    "run_at": "2026-12-11T21:07:26Z",
+    "collected": 111,
+    "new": 40,
+    "notebooklm_ok": 57,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
-    "notebooks_total": 117,
-    "unclassified": 4,
-    "merged": 0,
+    "notebooks_total": 118,
+    "unclassified": 3,
+    "merged": 3,
     "by_source": {
       "Zenn/Qiita": 53,
       "Unity/UE": 10,
       "CEDEC": 25,
-      "Papers": 32,
       "ReleaseNotes": 13,
       "X posts": 0,
       "GameMedia": 10
     },
-    "failed_sources": 5,
-    "source_failures": [
-      {
-        "source": "semantic_scholar:video tutorial software learning",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:software documentation outdated obsolete",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:LLM tutorial generation step by step",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:DCC tool learning curve creative softwar",
-        "error": "HTTP 429 after 5 attempts"
-      },
-      {
-        "source": "semantic_scholar:Houdini procedural generation learning",
-        "error": "HTTP 429 after 5 attempts"
-      }
-    ],
-    "watch_new": 2
+    "failed_sources": 0,
+    "source_failures": [],
+    "watch_new": 0
   },
   "weekly": {
     "status": "ok",
