@@ -1,18 +1,18 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-12T09:05:15Z",
-    "collected": 111,
-    "new": 22,
-    "notebooklm_ok": 36,
+    "run_at": "2026-12-12T22:39:29Z",
+    "collected": 109,
+    "new": 12,
+    "notebooklm_ok": 19,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
     "notebooks_total": 118,
-    "unclassified": 4,
-    "merged": 1,
+    "unclassified": 3,
+    "merged": 0,
     "by_source": {
-      "Zenn/Qiita": 53,
+      "Zenn/Qiita": 51,
       "Unity/UE": 10,
       "CEDEC": 25,
       "ReleaseNotes": 13,
@@ -21,7 +21,7 @@
     },
     "failed_sources": 0,
     "source_failures": [],
-    "watch_new": 1
+    "watch_new": 0
   },
   "weekly": {
     "status": "ok",
