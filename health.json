@@ -1,16 +1,16 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-12T22:39:29Z",
+    "run_at": "2026-12-13T09:03:33Z",
     "collected": 109,
-    "new": 12,
+    "new": 16,
     "notebooklm_ok": 19,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
-    "notebooks_total": 118,
-    "unclassified": 3,
-    "merged": 0,
+    "notebooks_total": 119,
+    "unclassified": 2,
+    "merged": 5,
     "by_source": {
       "Zenn/Qiita": 51,
       "Unity/UE": 10,
