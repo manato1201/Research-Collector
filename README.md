@@ -19,7 +19,7 @@
 <!-- HEALTH_START -->
 | 実行 | 最終実行 | 詳細 |
 |---|---|---|
-| Daily Collect | ✅ 2026-12-15T21:06:06Z | 収集110件 / 新規29件 / NotebookLM追加46件 / 要確認2件 |
+| Daily Collect | ✅ 2026-12-16T09:05:18Z | 収集108件 / 新規27件 / NotebookLM追加39件 / 要確認3件 / 重複統合1件 |
 | Weekly Digest | ✅ 2026-12-14T09:08:27Z | 29855文字生成 |
 <!-- HEALTH_END -->
 
