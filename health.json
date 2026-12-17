@@ -1,30 +1,34 @@
 {
   "daily": {
     "status": "ok",
-    "run_at": "2026-12-17T09:08:40Z",
-    "collected": 132,
-    "new": 22,
-    "notebooklm_ok": 28,
+    "run_at": "2026-12-17T21:13:18Z",
+    "collected": 130,
+    "new": 26,
+    "notebooklm_ok": 37,
     "notebooklm_skip": 0,
     "notebooklm_errors": 0,
     "notebooks_deleted": 0,
     "notebooks_total": 123,
-    "unclassified": 4,
-    "merged": 3,
+    "unclassified": 3,
+    "merged": 0,
     "by_source": {
-      "Zenn/Qiita": 51,
+      "Zenn/Qiita": 52,
       "Unity/UE": 10,
       "CEDEC": 25,
-      "Papers": 23,
+      "Papers": 20,
       "ReleaseNotes": 13,
       "X posts": 0,
       "GameMedia": 10
     },
-    "failed_sources": 4,
+    "failed_sources": 6,
     "source_failures": [
       {
-        "source": "semantic_scholar:developer documentation usage behavior",
-        "error": "HTTP 429 after 5 attempts"
+        "source": "arxiv:conversational agent learning assistance",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "arxiv:chatbot technical documentation question",
+        "error": "HTTP Error 429: Unknown Error"
       },
       {
         "source": "semantic_scholar:video tutorial software learning",
@@ -35,11 +39,15 @@
         "error": "HTTP 429 after 5 attempts"
       },
       {
+        "source": "semantic_scholar:tutorial maintenance technical debt",
+        "error": "HTTP 429 after 5 attempts"
+      },
+      {
         "source": "semantic_scholar",
-        "error": "rate limited (HTTP 429): 6 queries skipped"
+        "error": "rate limited (HTTP 429): 5 queries skipped"
       }
     ],
-    "watch_new": 1
+    "watch_new": 0
   },
   "weekly": {
     "status": "ok",
